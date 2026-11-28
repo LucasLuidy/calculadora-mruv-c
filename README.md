@@ -2,9 +2,9 @@
 
 Programa de console em **C** para calcular velocidade inicial, velocidade final, aceleração ou tempo no Movimento Retilíneo Uniformemente Variado (MRUV). Você escolhe a grandeza no menu, informa os outros três valores e recebe o resultado.
 
-### Sobre o projeto
+### Sobre a atividade
 
-Exercício de programação em C que reúne cálculos de física e um menu de opções. O código usa `switch` para escolher o cálculo e um laço `while` para manter o programa em execução até que o usuário escolha sair.
+Este projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O programa aplica fórmulas do MRUV em uma calculadora com menu de opções, usando `switch` para selecionar o cálculo e `while` para permitir novas operações até o usuário escolher sair.
 
 ### Como funciona
 
