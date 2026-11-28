@@ -4,7 +4,7 @@ Programa de console em **C** para calcular velocidade inicial, velocidade final,
 
 ### Sobre a atividade
 
-Este projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O programa aplica fórmulas do MRUV em uma calculadora com menu de opções, usando `switch` para selecionar o cálculo e `while` para permitir novas operações até o usuário escolher sair.
+Esta atividade foi desenvolvidoa em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O programa aplica fórmulas do MRUV em uma calculadora com menu de opções, usando `switch` para selecionar o cálculo e `while` para permitir novas operações até o usuário escolher sair.
 
 ### Como funciona
 
